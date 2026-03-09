@@ -1,0 +1,46 @@
+### Variables
+@baseUrl = http://localhost:5000
+
+### Test 1: Accueil - GET /
+GET {{baseUrl}}/
+
+### Test 2: Récupérer tous les utilisateurs - GET /users
+GET {{baseUrl}}/users
+
+### Test 3: Récupérer un utilisateur spécifique - GET /users/1
+GET {{baseUrl}}/users/1
+
+### Test 4: Récupérer un utilisateur inexistant - GET /users/99
+GET {{baseUrl}}/users/99
+
+### Test 5: Créer un nouvel utilisateur - POST /users
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Charlie",
+  "email": "charlie@example.com"
+}
+
+### Test 6: Créer un utilisateur sans les champs requis - POST /users (devrait échouer)
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Diana"
+}
+
+### Test 7: Mettre à jour un utilisateur - PUT /users/1
+PUT {{baseUrl}}/users/1
+Content-Type: application/json
+
+{
+  "name": "Alice Updated",
+  "email": "alice.updated@example.com"
+}
+
+### Test 8: Supprimer un utilisateur - DELETE /users/2
+DELETE {{baseUrl}}/users/2
+
+### Test 9: Vérifier la suppression - GET /users
+GET {{baseUrl}}/users
