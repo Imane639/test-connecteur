@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # API de Test - Guide d'utilisation
 
 ## 📋 Description
@@ -130,3 +131,6 @@ curl -X DELETE http://localhost:5000/users/1
 - Pour désactiver l'environnement virtuel : `deactivate`
 - Pour réinstaller les dépendances depuis requirements.txt : `pip install -r requirements.txt`
 - Prochaine étape : écrire le résultat de ton API dans un fichier.
+=======
+# test-connecteur
+>>>>>>> a5114996949a7651db08c5866efceb96183e0fe9
